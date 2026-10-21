@@ -58,5 +58,15 @@
 	"repo": "Popoto-anonymous/SC-SPGear",
 	"name": "SP Gear",
 	"description": "A set of weapons (and other stuff) focused on helping you grind.\nSee Readme.md"
+  },
+  {
+	"repo": "Zychronix/lloyd_mod",
+	"name": "Lloyd Mod",
+	"description": "Mod Author contact SirFancyBacon."
+  },
+  {
+	"repo": "avionanx/fashigoon",
+	"name": "Fashigoon",
+	"description": "Fashigoon is a character customization mod for Severed Chains.\nSee Readme.md"
   }
 ]
