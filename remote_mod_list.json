@@ -68,5 +68,10 @@
 	"repo": "avionanx/fashigoon",
 	"name": "Fashigoon",
 	"description": "Fashigoon is a character customization mod for Severed Chains.\nSee Readme.md"
+  },
+  {
+	"repo": "SimoneP91/LOD-Wings-of-Destiny",
+	"name": "Wings of Destiny",
+	"description": "A gameplay overhaul for The Legend of Dragoon on Severed Chains 3.0.\nSee Readme.md"
   }
 ]
